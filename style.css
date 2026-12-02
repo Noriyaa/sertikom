@@ -463,40 +463,94 @@ h1 {
   .package-card { flex: 0 0 270px; }
 }
 
-.package-modal {
-  border: 0;
-  border-radius: 24px;
-  overflow: hidden;
+.contact-section {
+  background: var(--bg);
+  padding: 100px 0 90px;
 }
 
-.modal-img {
-  width: 100%;
-  height: 220px;
-  object-fit: cover;
-}
-
-.modal-name {
-  font-weight: 800;
-  color: var(--navy);
-  margin-bottom: 1rem;
-}
-
-.modal-info {
-  list-style: none;
-  padding: 0;
-  margin: 0 0 1.25rem;
-}
-
-.modal-info li {
-  display: flex;
-  gap: 0.7rem;
-  margin-bottom: 0.6rem;
+.contact-desc {
+  max-width: 620px;
+  margin: 0.75rem auto 0;
   color: #4b5563;
 }
 
-.modal-info i {
-  color: #663399;
-  width: 18px;
-  text-align: center;
-  margin-top: 0.25rem;
+.contact-info,
+.contact-form {
+  height: 100%;
+  background: #fff;
+  border: 1px solid #ece7f3;
+  border-radius: 24px;
+  padding: 2rem;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.05);
+}
+
+.contact-heading {
+  font-size: 1.2rem;
+  font-weight: 800;
+  color: var(--navy);
+  margin-bottom: 1.5rem;
+}
+
+.contact-list {
+  list-style: none;
+  margin: 0;
+}
+
+.contact-list li {
+  display: flex;
+  align-items: flex-start;
+  gap: 1rem;
+  margin-bottom: 1.4rem;
+  color: #1f2933;
+}
+
+.contact-list li:last-child {
+  margin-bottom: 0;
+}
+
+.contact-list i {
+  flex: 0 0 44px;
+  height: 44px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #f1e6fb;
+  color: var(--accent);
+  border-radius: 12px;
+  font-size: 1.1rem;
+}
+
+.contact-list span {
+  display: block;
+  font-size: 0.8rem;
+  font-weight: 700;
+  color: #6b7280;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.contact-list a {
+  color: #1f2933;
+  text-decoration: none;
+}
+
+.contact-list a:hover {
+  color: var(--accent);
+}
+
+.contact-form .form-label {
+  font-weight: 600;
+  color: var(--navy);
+}
+
+.contact-form .form-control:focus {
+  border-color: var(--accent);
+  box-shadow: 0 0 0 0.2rem rgba(102, 51, 153, 0.15);
+}
+
+.site-footer {
+  background: #1f2933;
+  color: #fff;
+  padding: 1.5rem 0;
+  font-size: 0.9rem;
 }
