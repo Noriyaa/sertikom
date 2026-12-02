@@ -1,374 +1,542 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Sertikom</title>
-  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css"
-    rel="stylesheet" integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX"
-    crossorigin="anonymous">
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@14.0.1/swiper-bundle.min.css">
-  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css">
-</head>
-<body>
-
-  <!-- ini navbar -->
-  <nav class="navbar navbar-expand-lg nav-overlay">
-    <div class="container">
-      <a class="navbar-brand" href="#home">JelajahNusa</a>
-      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
-        <span class="navbar-toggler-icon"></span>
-      </button>
-      <div class="collapse navbar-collapse" id="navbarNav">
-        <ul class="navbar-nav ms-auto">
-          <li class="nav-item">
-            <a class="nav-link active" aria-current="page" href="#home">Home</a>
-          </li>
-          <li class="nav-item">
-            <a class="nav-link" href="#about">About</a>
-          </li>
-          <li class="nav-item">
-            <a class="nav-link" href="#destinasi">Destination</a>
-          </li>
-          <li class="nav-item">
-            <a class="nav-link" href="#packages">Packages</a>
-          </li>
-          <li class="nav-item">
-            <a class="nav-link" href="#contact">Contact</a>
-          </li>
-        </ul>
-      </div>
-    </div>
-  </nav>
-
-  <!-- ini hero -->
-  <section class="hero" id="home">
-    <div class="hero-left">
-      <div class="judul">
-        <i class="fa-solid fa-plane"></i>
-        <span class="mainjud">JelajahNusa</span>
-      </div>
-
-      <div class="hero-body">
-        <h1 class="hero-title">Jelajahi Keindahan Indonesia Bersama JelajahNusa</h1>
-        <p class="hero-text">
-          Temukan pengalaman perjalanan yang berkesan, mulai dari pantai tropis,
-          pegunungan, hingga kekayaan budaya Nusantara.
-        </p>
-        <a href="#destinasi" class="btn btn-lg hero-btn">Explore Destinations</a>
-        <a href="pesanpaket.html" class="btn btn-lg hero-btn">Pesan Paketc</a>
-      </div>
-    </div>
-
-    <div class="hero-visual">
-      <i class="fa-solid fa-plane plane plane-1"></i>
-      <i class="fa-solid fa-plane plane plane-2"></i>
-    </div>
-  </section>
-
-  <!-- ini about -->
-  <section class="feature-section" id="about">
-    <div class="container">
-      <div class="row align-items-center g-5">
-
-        <div class="col-lg-6">
-          <div class="img-wrap">
-            <img class="colimg" src="Asset/download (1).jpg"
-                 alt="Jalan desa dengan pemandangan pegunungan hijau di Indonesia">
-          </div>
-        </div>
-
-        <div class="col-lg-6 text-start">
-          <h2 class="coljudul">Your Journey, <br>Our Passion</h2>
-
-          <p class="colteks">
-            JelajahNusa adalah mitra perjalanan wisata yang membantu Anda menemukan
-            destinasi, paket liburan, maupun pengalaman budaya yang sesuai keinginan.
-            Kami mengenal karakter setiap daerah dan membantu Anda memahami pilihan
-            perjalanan yang tersedia sebelum menentukan rencana.
-          </p>
-
-          <p class="colteks">
-            Pendampingan kami mencakup konsultasi tujuan wisata, penyusunan itinerary,
-            pembahasan biaya, hingga pengaturan transportasi dan akomodasi. Setiap
-            informasi disampaikan dengan jelas agar Anda dapat berangkat dengan lebih
-            tenang, baik untuk liburan keluarga, perjalanan bersama teman, maupun
-            petualangan seorang diri.
-          </p>
-
-          <ul class="about-list">
-            <li><i class="fa-solid fa-circle-check"></i> Konsultasi sesuai tujuan dan anggaran perjalanan</li>
-            <li><i class="fa-solid fa-circle-check"></i> Informasi destinasi dan harga paket yang transparan</li>
-            <li><i class="fa-solid fa-circle-check"></i> Pendampingan profesional dari perencanaan hingga kepulangan</li>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sertikom</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX"
+      crossorigin="anonymous"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/swiper@14.0.1/swiper-bundle.min.css"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- ini navbar -->
+    <nav class="navbar navbar-expand-lg nav-overlay">
+      <div class="container">
+        <a class="navbar-brand" href="#home">JelajahNusa</a>
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarNav"
+          aria-controls="navbarNav"
+          aria-expanded="false"
+          aria-label="Toggle navigation"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+          <ul class="navbar-nav ms-auto">
+            <li class="nav-item">
+              <a class="nav-link active" aria-current="page" href="#home"
+                >Home</a
+              >
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#about">About</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#destinasi">Destination</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#packages">Packages</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#contact">Contact</a>
+            </li>
           </ul>
-
-          <a href="#destinasi" class="btn btn-lg hero-btn">Lihat Destinasi</a>
         </div>
-
       </div>
-    </div>
-  </section>
+    </nav>
 
-  <!-- ini destinasi -->
-  <section id="destinasi" class="destinations">
-    <h2 class="destjud">Explore Popular Destinations</h2>
-
-    <div class="swiper mySwiper">
-      <div class="swiper-wrapper">
-
-        <div class="swiper-slide">
-          <article class="dest-card">
-            <img src="Asset/Tanna lot , Bali.jpg" alt="Bali">
-            <div class="dest-body">
-              <span class="dest-loc"><i class="fa-solid fa-location-dot"></i> Bali</span>
-              <h3 class="dest-title">Bali</h3>
-              <p class="dest-text">Tempat wisata populer dengan pemandangan yang indah nan ikonik.</p>
-              <a href="detail/detail2.html" class="dest-link" target="_blank">Lihat Detail <i class="fa-solid fa-arrow-right"></i></a>
-            </div>
-          </article>
+    <!-- ini hero -->
+    <section class="hero" id="home">
+      <div class="hero-left">
+        <div class="judul">
+          <i class="fa-solid fa-plane"></i>
+          <span class="mainjud">JelajahNusa</span>
         </div>
 
-        <div class="swiper-slide">
-          <article class="dest-card">
-            <img src="Asset/pexels-angke-widya-2152285812-32157316.jpg" alt="Raja Ampat">
-            <div class="dest-body">
-              <span class="dest-loc"><i class="fa-solid fa-location-dot"></i> Papua Barat Daya</span>
-              <h3 class="dest-title">Raja Ampat</h3>
-              <p class="dest-text">Perkumpulan pulau indah nan menawan.</p>
-              <a href="detail/detail3.html" class="dest-link">Lihat Detail <i class="fa-solid fa-arrow-right"></i></a>
-            </div>
-          </article>
+        <div class="hero-body">
+          <h1 class="hero-title">
+            Jelajahi Keindahan Indonesia Bersama JelajahNusa
+          </h1>
+          <p class="hero-text">
+            Temukan pengalaman perjalanan yang berkesan, mulai dari pantai
+            tropis, pegunungan, hingga kekayaan budaya Nusantara.
+          </p>
+          <a href="#destinasi" class="btn btn-lg hero-btn"
+            >Explore Destinations</a
+          >
+          <a href="pesanpaket.html" class="btn btn-lg hero-btn">Pesan Paketc</a>
         </div>
-
-        <div class="swiper-slide">
-          <article class="dest-card">
-            <img src="Asset/pexels-lim-jia-le-1643207804-34390984.jpg" alt="Bromo">
-            <div class="dest-body">
-              <span class="dest-loc"><i class="fa-solid fa-location-dot"></i> Jawa Timur</span>
-              <h3 class="dest-title">Bromo</h3>
-              <p class="dest-text">Gunung dengan pemandangan sunset yang indah.</p>
-              <a href="detail/detail4.html" class="dest-link">Lihat Detail <i class="fa-solid fa-arrow-right"></i></a>
-            </div>
-          </article>
-        </div>
-
-        <div class="swiper-slide">
-          <article class="dest-card">
-            <img src="Asset/pexels-terasdondon-31987649.jpg" alt="Labuan Bajo">
-            <div class="dest-body">
-              <span class="dest-loc"><i class="fa-solid fa-location-dot"></i> NTT</span>
-              <h3 class="dest-title">Labuan Bajo</h3>
-              <p class="dest-text">Pemandangan indah yang dilengkapi oleh perahu untuk menemani harimu.</p>
-              <a href="detail/detail5.html" class="dest-link">Lihat Detail <i class="fa-solid fa-arrow-right"></i></a>
-            </div>
-          </article>
-        </div>
-
-        <div class="swiper-slide">
-          <article class="dest-card">
-            <img src="Asset/Pantai Ora Maluku Dengan Suasana Layaknya Maldives - Wisata Milenial.jpg" alt="Pantai Ora">
-            <div class="dest-body">
-              <span class="dest-loc"><i class="fa-solid fa-location-dot"></i> Maluku</span>
-              <h3 class="dest-title">Pantai Ora</h3>
-              <p class="dest-text">Pantai dengan air jernih dan cottage di atas laut yang terasa seperti Maladewa.</p>
-              <a href="detail/detail.html" class="dest-link">Lihat Detail <i class="fa-solid fa-arrow-right"></i></a>
-            </div>
-          </article>
-        </div>
-
-      </div>
-      <div class="swiper-pagination"></div>
-    </div>
-  </section>
-
-  <!-- ini paket -->
-  <section class="package-section" id="packages">
-    <div class="container">
-      <div class="section-head text-center">
-        <h2 class="section-title">Choose Your Next Adventure</h2>
-      </div>
-    </div>
-
-    <div class="package-grid" id="packageGrid">
-
-      <article class="package-card">
-        <div class="package-img-wrap">
-          <img class="package-img" src="Asset/Tanna lot , Bali.jpg" alt="Bali Escape">
-          <span class="package-badge"><i class="fa-regular fa-clock"></i> 3 Hari 2 Malam</span>
-        </div>
-        <div class="package-body">
-          <h3 class="package-name">Bali Escape</h3>
-          <p class="package-dest"><i class="fa-solid fa-location-dot"></i>Bali</p>
-          <p class="package-highlight">Pantai, budaya, dan sunset</p>
-          <div class="package-footer">
-            <p class="package-price">Rp2.450.000 <small>/ orang</small></p>
-            <a href="detailpaket/paket.html?id=bali" class="btn hero-btn package-btn">Detail Paket</a>
-          </div>
-        </div>
-      </article>
-
-      <article class="package-card">
-        <div class="package-img-wrap">
-          <img class="package-img" src="Asset/pexels-lim-jia-le-1643207804-34390984.jpg" alt="Bromo Sunrise Trip">
-          <span class="package-badge"><i class="fa-regular fa-clock"></i> 2 Hari 1 Malam</span>
-        </div>
-        <div class="package-body">
-          <h3 class="package-name">Bromo Sunrise Trip</h3>
-          <p class="package-dest"><i class="fa-solid fa-location-dot"></i>Gunung Bromo, Jawa Timur</p>
-          <p class="package-highlight">Sunrise dan lautan pasir</p>
-          <div class="package-footer">
-            <p class="package-price">Rp1.350.000 <small>/ orang</small></p>
-            <a href="detailpaket/paket.html?id=bromo" class="btn hero-btn package-btn">Detail Paket</a>
-          </div>
-        </div>
-      </article>
-
-      <article class="package-card">
-        <div class="package-img-wrap">
-          <img class="package-img" src="Asset/pexels-angke-widya-2152285812-32157316.jpg" alt="Raja Ampat Discovery">
-          <span class="package-badge"><i class="fa-regular fa-clock"></i> 4 Hari 3 Malam</span>
-        </div>
-        <div class="package-body">
-          <h3 class="package-name">Raja Ampat Discovery</h3>
-          <p class="package-dest"><i class="fa-solid fa-location-dot"></i>Raja Ampat, Papua Barat Daya</p>
-          <p class="package-highlight">Island hopping dan snorkeling</p>
-          <div class="package-footer">
-            <p class="package-price">Rp5.750.000 <small>/ orang</small></p>
-            <a href="detailpaket/paket.html?id=rajaampat" class="btn hero-btn package-btn">Detail Paket</a>
-          </div>
-        </div>
-      </article>
-
-      <article class="package-card">
-        <div class="package-img-wrap">
-          <img class="package-img" src="Asset/pexels-terasdondon-31987649.jpg" alt="Labuan Bajo Explorer">
-          <span class="package-badge"><i class="fa-regular fa-clock"></i> 3 Hari 2 Malam</span>
-        </div>
-        <div class="package-body">
-          <h3 class="package-name">Labuan Bajo Explorer</h3>
-          <p class="package-dest"><i class="fa-solid fa-location-dot"></i>Labuan Bajo, NTT</p>
-          <p class="package-highlight">Pulau Komodo dan sailing</p>
-          <div class="package-footer">
-            <p class="package-price">Rp3.950.000 <small>/ orang</small></p>
-            <a href="detailpaket/paket.html?id=labuanbajo" class="btn hero-btn package-btn">Detail Paket</a>
-          </div>
-        </div>
-      </article>
-
-      <article class="package-card">
-        <div class="package-img-wrap">
-          <img class="package-img" src="Asset/Pantai Ora Maluku Dengan Suasana Layaknya Maldives - Wisata Milenial.jpg" alt="Pantai Ora Retreat">
-          <span class="package-badge"><i class="fa-regular fa-clock"></i> 3 Hari 2 Malam</span>
-        </div>
-        <div class="package-body">
-          <h3 class="package-name">Pantai Ora Retreat</h3>
-          <p class="package-dest"><i class="fa-solid fa-location-dot"></i>Pantai Ora, Seram, Maluku</p>
-          <p class="package-highlight">Bungalow di atas air dan snorkeling</p>
-          <div class="package-footer">
-            <p class="package-price">Rp4.750.000 <small>/ orang</small></p>
-            <a href="detailpaket/paket.html?id=pantaiora" class="btn hero-btn package-btn">Detail Paket</a>
-          </div>
-        </div>
-      </article>
-
-    </div>
-  </section>
-
-  <!-- ini kontak -->
-  <section class="contact-section" id="contact">
-    <div class="container">
-      <div class="section-head text-center">
-        <h2 class="section-title">Hubungi Kami</h2>
-        <p class="contact-desc">Punya pertanyaan atau ingin merencanakan liburan? Hubungi tim JelajahNusa melalui informasi berikut.</p>
       </div>
 
-      <div class="row g-4 justify-content-center">
+      <div class="hero-visual">
+        <i class="fa-solid fa-plane plane plane-1"></i>
+        <i class="fa-solid fa-plane plane plane-2"></i>
+      </div>
+    </section>
 
-        <div class="col-lg-5">
-          <div class="contact-info">
-            <h3 class="contact-heading">Informasi Kontak</h3>
-            <ul class="contact-list">
+    <!-- ini about -->
+    <section class="feature-section" id="about">
+      <div class="container">
+        <div class="row align-items-center g-5">
+          <div class="col-lg-6">
+            <div class="img-wrap">
+              <img
+                class="colimg"
+                src="Asset/download (1).jpg"
+                alt="Jalan desa dengan pemandangan pegunungan hijau di Indonesia"
+              />
+            </div>
+          </div>
+
+          <div class="col-lg-6 text-start">
+            <h2 class="coljudul">Your Journey, <br />Our Passion</h2>
+
+            <p class="colteks">
+              JelajahNusa adalah mitra perjalanan wisata yang membantu Anda
+              menemukan destinasi, paket liburan, maupun pengalaman budaya yang
+              sesuai keinginan. Kami mengenal karakter setiap daerah dan
+              membantu Anda memahami pilihan perjalanan yang tersedia sebelum
+              menentukan rencana.
+            </p>
+
+            <p class="colteks">
+              Pendampingan kami mencakup konsultasi tujuan wisata, penyusunan
+              itinerary, pembahasan biaya, hingga pengaturan transportasi dan
+              akomodasi. Setiap informasi disampaikan dengan jelas agar Anda
+              dapat berangkat dengan lebih tenang, baik untuk liburan keluarga,
+              perjalanan bersama teman, maupun petualangan seorang diri.
+            </p>
+
+            <ul class="about-list">
               <li>
-                <i class="fa-solid fa-location-dot"></i>
-                <div><span>Alamat</span>Jl. Poras No. 7, Bogor</div>
+                <i class="fa-solid fa-circle-check"></i> Konsultasi sesuai
+                tujuan dan anggaran perjalanan
               </li>
               <li>
-                <i class="fa-solid fa-phone"></i>
-                <div><span>Telepon</span><a href="tel:+622518376224">(0251) 8376 224</a></div>
+                <i class="fa-solid fa-circle-check"></i> Informasi destinasi dan
+                harga paket yang transparan
               </li>
               <li>
-                <i class="fa-solid fa-envelope"></i>
-                <div><span>Email</span><a href="mailto:hello@jelajahnusa.id">hello@jelajahnusa.id</a></div>
-              </li>
-              <li>
-                <i class="fa-brands fa-instagram"></i>
-                <div><span>Instagram</span><a href="https://instagram.com/jelajahnusa" target="_blank" rel="noopener">@jelajahnusa</a></div>
+                <i class="fa-solid fa-circle-check"></i> Pendampingan
+                profesional dari perencanaan hingga kepulangan
               </li>
             </ul>
+
+            <a href="#destinasi" class="btn btn-lg hero-btn">Lihat Destinasi</a>
           </div>
         </div>
-
-        <div class="col-lg-7">
-          <div id="formSuccess" class="alert alert-success d-none" role="alert">
-            <i class="fa-solid fa-circle-check"></i>
-            Pesan terkirim.
-          </div>
-
-          <form id="contactForm" class="contact-form" novalidate>
-            <h3 class="contact-heading">Formulir Kontak</h3>
-            <div class="mb-3">
-              <label for="cName" class="form-label">Nama Lengkap</label>
-              <input type="text" id="cName" class="form-control">
-              <div class="invalid-feedback"></div>
-            </div>
-            <div class="mb-3">
-              <label for="cEmail" class="form-label">Email</label>
-              <input type="email" id="cEmail" class="form-control">
-              <div class="invalid-feedback"></div>
-            </div>
-            <div class="mb-3">
-              <label for="cSubject" class="form-label">Subjek</label>
-              <input type="text" id="cSubject" class="form-control">
-              <div class="invalid-feedback"></div>
-            </div>
-            <div class="mb-3">
-              <label for="cMessage" class="form-label">Pesan</label>
-              <textarea id="cMessage" rows="5" class="form-control"></textarea>
-              <div class="invalid-feedback"></div>
-            </div>
-            <button type="submit" class="btn hero-btn mt-0">Kirim Pesan</button>
-          </form>
-        </div>
-
       </div>
-    </div>
-  </section>
+    </section>
 
-  <footer class="site-footer">
-    <div class="container text-center">
-      <p>JelajahNusa, Travel Agency Andalan mu.</p>
-    </div>
-  </footer>
+    <!-- ini destinasi -->
+    <section id="destinasi" class="destinations">
+      <h2 class="destjud">Explore Popular Destinations</h2>
 
-  <script src="https://cdn.jsdelivr.net/npm/swiper@14.0.1/swiper-bundle.min.js"></script>
-  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js" integrity="sha384-WyOxWvTyr1QaMPfiPJSv76iReVthorl5uWlFtZPyK0IEB0hGzo9y5Bp9mYanr8Bu" crossorigin="anonymous"></script>
-  <script src="contact.js"></script>
-  <script>
-    var swiper = new Swiper('.mySwiper', {
-      slidesPerView: 1,
-      spaceBetween: 20,
-      loop: true,
-      pagination: {
-        el: '.swiper-pagination',
-        clickable: true,
-      },
-      breakpoints: {
-        768: { slidesPerView: 2 },
-        992: { slidesPerView: 3 },
-      },
-    });
-  </script>
-</body>
+      <div class="swiper mySwiper">
+        <div class="swiper-wrapper">
+          <div class="swiper-slide">
+            <article class="dest-card">
+              <img src="Asset/Tanna lot , Bali.jpg" alt="Bali" />
+              <div class="dest-body">
+                <span class="dest-loc"
+                  ><i class="fa-solid fa-location-dot"></i> Bali</span
+                >
+                <h3 class="dest-title">Bali</h3>
+                <p class="dest-text">
+                  Tempat wisata populer dengan pemandangan yang indah nan
+                  ikonik.
+                </p>
+                <a href="detail/detail2.html" class="dest-link" target="_blank"
+                  >Lihat Detail <i class="fa-solid fa-arrow-right"></i
+                ></a>
+              </div>
+            </article>
+          </div>
+
+          <div class="swiper-slide">
+            <article class="dest-card">
+              <img
+                src="Asset/pexels-angke-widya-2152285812-32157316.jpg"
+                alt="Raja Ampat"
+              />
+              <div class="dest-body">
+                <span class="dest-loc"
+                  ><i class="fa-solid fa-location-dot"></i> Papua Barat
+                  Daya</span
+                >
+                <h3 class="dest-title">Raja Ampat</h3>
+                <p class="dest-text">Perkumpulan pulau indah nan menawan.</p>
+                <a href="detail/detail3.html" class="dest-link"
+                  >Lihat Detail <i class="fa-solid fa-arrow-right"></i
+                ></a>
+              </div>
+            </article>
+          </div>
+
+          <div class="swiper-slide">
+            <article class="dest-card">
+              <img
+                src="Asset/pexels-lim-jia-le-1643207804-34390984.jpg"
+                alt="Bromo"
+              />
+              <div class="dest-body">
+                <span class="dest-loc"
+                  ><i class="fa-solid fa-location-dot"></i> Jawa Timur</span
+                >
+                <h3 class="dest-title">Bromo</h3>
+                <p class="dest-text">
+                  Gunung dengan pemandangan sunset yang indah.
+                </p>
+                <a href="detail/detail4.html" class="dest-link"
+                  >Lihat Detail <i class="fa-solid fa-arrow-right"></i
+                ></a>
+              </div>
+            </article>
+          </div>
+
+          <div class="swiper-slide">
+            <article class="dest-card">
+              <img
+                src="Asset/pexels-terasdondon-31987649.jpg"
+                alt="Labuan Bajo"
+              />
+              <div class="dest-body">
+                <span class="dest-loc"
+                  ><i class="fa-solid fa-location-dot"></i> NTT</span
+                >
+                <h3 class="dest-title">Labuan Bajo</h3>
+                <p class="dest-text">
+                  Pemandangan indah yang dilengkapi oleh perahu untuk menemani
+                  harimu.
+                </p>
+                <a href="detail/detail5.html" class="dest-link"
+                  >Lihat Detail <i class="fa-solid fa-arrow-right"></i
+                ></a>
+              </div>
+            </article>
+          </div>
+
+          <div class="swiper-slide">
+            <article class="dest-card">
+              <img
+                src="Asset/Pantai Ora Maluku Dengan Suasana Layaknya Maldives - Wisata Milenial.jpg"
+                alt="Pantai Ora"
+              />
+              <div class="dest-body">
+                <span class="dest-loc"
+                  ><i class="fa-solid fa-location-dot"></i> Maluku</span
+                >
+                <h3 class="dest-title">Pantai Ora</h3>
+                <p class="dest-text">
+                  Pantai dengan air jernih dan cottage di atas laut yang terasa
+                  seperti Maladewa.
+                </p>
+                <a href="detail/detail.html" class="dest-link"
+                  >Lihat Detail <i class="fa-solid fa-arrow-right"></i
+                ></a>
+              </div>
+            </article>
+          </div>
+        </div>
+        <div class="swiper-pagination"></div>
+      </div>
+    </section>
+
+    <!-- ini paket -->
+    <section class="package-section" id="packages">
+      <div class="container">
+        <div class="section-head text-center">
+          <h2 class="section-title">Choose Your Next Adventure</h2>
+        </div>
+      </div>
+
+      <div class="package-grid" id="packageGrid">
+        <article class="package-card">
+          <div class="package-img-wrap">
+            <img
+              class="package-img"
+              src="Asset/Tanna lot , Bali.jpg"
+              alt="Bali Escape"
+            />
+            <span class="package-badge"
+              ><i class="fa-regular fa-clock"></i> 3 Hari 2 Malam</span
+            >
+          </div>
+          <div class="package-body">
+            <h3 class="package-name">Bali Escape</h3>
+            <p class="package-dest">
+              <i class="fa-solid fa-location-dot"></i>Bali
+            </p>
+            <p class="package-highlight">Pantai, budaya, dan sunset</p>
+            <div class="package-footer">
+              <p class="package-price">Rp2.450.000 <small>/ orang</small></p>
+              <a
+                href="detailpaket/paket.html?id=bali"
+                class="btn hero-btn package-btn"
+                >Detail Paket</a
+              >
+            </div>
+          </div>
+        </article>
+
+        <article class="package-card">
+          <div class="package-img-wrap">
+            <img
+              class="package-img"
+              src="Asset/pexels-lim-jia-le-1643207804-34390984.jpg"
+              alt="Bromo Sunrise Trip"
+            />
+            <span class="package-badge"
+              ><i class="fa-regular fa-clock"></i> 2 Hari 1 Malam</span
+            >
+          </div>
+          <div class="package-body">
+            <h3 class="package-name">Bromo Sunrise Trip</h3>
+            <p class="package-dest">
+              <i class="fa-solid fa-location-dot"></i>Gunung Bromo, Jawa Timur
+            </p>
+            <p class="package-highlight">Sunrise dan lautan pasir</p>
+            <div class="package-footer">
+              <p class="package-price">Rp1.350.000 <small>/ orang</small></p>
+              <a
+                href="detailpaket/paket.html?id=bromo"
+                class="btn hero-btn package-btn"
+                >Detail Paket</a
+              >
+            </div>
+          </div>
+        </article>
+
+        <article class="package-card">
+          <div class="package-img-wrap">
+            <img
+              class="package-img"
+              src="Asset/pexels-angke-widya-2152285812-32157316.jpg"
+              alt="Raja Ampat Discovery"
+            />
+            <span class="package-badge"
+              ><i class="fa-regular fa-clock"></i> 4 Hari 3 Malam</span
+            >
+          </div>
+          <div class="package-body">
+            <h3 class="package-name">Raja Ampat Discovery</h3>
+            <p class="package-dest">
+              <i class="fa-solid fa-location-dot"></i>Raja Ampat, Papua Barat
+              Daya
+            </p>
+            <p class="package-highlight">Island hopping dan snorkeling</p>
+            <div class="package-footer">
+              <p class="package-price">Rp5.750.000 <small>/ orang</small></p>
+              <a
+                href="detailpaket/paket.html?id=rajaampat"
+                class="btn hero-btn package-btn"
+                >Detail Paket</a
+              >
+            </div>
+          </div>
+        </article>
+
+        <article class="package-card">
+          <div class="package-img-wrap">
+            <img
+              class="package-img"
+              src="Asset/pexels-terasdondon-31987649.jpg"
+              alt="Labuan Bajo Explorer"
+            />
+            <span class="package-badge"
+              ><i class="fa-regular fa-clock"></i> 3 Hari 2 Malam</span
+            >
+          </div>
+          <div class="package-body">
+            <h3 class="package-name">Labuan Bajo Explorer</h3>
+            <p class="package-dest">
+              <i class="fa-solid fa-location-dot"></i>Labuan Bajo, NTT
+            </p>
+            <p class="package-highlight">Pulau Komodo dan sailing</p>
+            <div class="package-footer">
+              <p class="package-price">Rp3.950.000 <small>/ orang</small></p>
+              <a
+                href="detailpaket/paket.html?id=labuanbajo"
+                class="btn hero-btn package-btn"
+                >Detail Paket</a
+              >
+            </div>
+          </div>
+        </article>
+
+        <article class="package-card">
+          <div class="package-img-wrap">
+            <img
+              class="package-img"
+              src="Asset/Pantai Ora Maluku Dengan Suasana Layaknya Maldives - Wisata Milenial.jpg"
+              alt="Pantai Ora Retreat"
+            />
+            <span class="package-badge"
+              ><i class="fa-regular fa-clock"></i> 3 Hari 2 Malam</span
+            >
+          </div>
+          <div class="package-body">
+            <h3 class="package-name">Pantai Ora Retreat</h3>
+            <p class="package-dest">
+              <i class="fa-solid fa-location-dot"></i>Pantai Ora, Seram, Maluku
+            </p>
+            <p class="package-highlight">Bungalow di atas air dan snorkeling</p>
+            <div class="package-footer">
+              <p class="package-price">Rp4.750.000 <small>/ orang</small></p>
+              <a
+                href="detailpaket/paket.html?id=pantaiora"
+                class="btn hero-btn package-btn"
+                >Detail Paket</a
+              >
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ini kontak -->
+    <section class="contact-section" id="contact">
+      <div class="container">
+        <div class="section-head text-center">
+          <h2 class="section-title">Hubungi Kami</h2>
+          <p class="contact-desc">
+            Punya pertanyaan atau ingin merencanakan liburan? Hubungi tim
+            JelajahNusa melalui informasi berikut.
+          </p>
+        </div>
+
+        <div class="row g-4 justify-content-center">
+          <div class="col-lg-5">
+            <div class="contact-info">
+              <h3 class="contact-heading">Informasi Kontak</h3>
+              <ul class="contact-list">
+                <li>
+                  <i class="fa-solid fa-location-dot"></i>
+                  <div><span>Alamat</span>Jl. Poras No. 7, Bogor</div>
+                </li>
+                <li>
+                  <i class="fa-solid fa-phone"></i>
+                  <div>
+                    <span>Telepon</span
+                    ><a href="tel:+622518376224">(0251) 8376 224</a>
+                  </div>
+                </li>
+                <li>
+                  <i class="fa-solid fa-envelope"></i>
+                  <div>
+                    <span>Email</span
+                    ><a href="mailto:hello@jelajahnusa.id"
+                      >hello@jelajahnusa.id</a
+                    >
+                  </div>
+                </li>
+                <li>
+                  <i class="fa-brands fa-instagram"></i>
+                  <div>
+                    <span>Instagram</span
+                    ><a
+                      href="https://instagram.com/jelajahnusa"
+                      target="_blank"
+                      rel="noopener"
+                      >@jelajahnusa</a
+                    >
+                  </div>
+                </li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="col-lg-7">
+            <div
+              id="formSuccess"
+              class="alert alert-success d-none"
+              role="alert"
+            >
+              <i class="fa-solid fa-circle-check"></i>
+              Pesan terkirim.
+            </div>
+
+            <form id="contactForm" class="contact-form" novalidate>
+              <h3 class="contact-heading">Formulir Kontak</h3>
+              <div class="mb-3">
+                <label for="cName" class="form-label">Nama Lengkap</label>
+                <input type="text" id="cName" class="form-control" />
+                <div class="invalid-feedback"></div>
+              </div>
+              <div class="mb-3">
+                <label for="cEmail" class="form-label">Email</label>
+                <input type="email" id="cEmail" class="form-control" />
+                <div class="invalid-feedback"></div>
+              </div>
+              <div class="mb-3">
+                <label for="cSubject" class="form-label">Subjek</label>
+                <input type="text" id="cSubject" class="form-control" />
+                <div class="invalid-feedback"></div>
+              </div>
+              <div class="mb-3">
+                <label for="cMessage" class="form-label">Pesan</label>
+                <textarea
+                  id="cMessage"
+                  rows="5"
+                  class="form-control"
+                ></textarea>
+                <div class="invalid-feedback"></div>
+              </div>
+              <button type="submit" class="btn hero-btn mt-0">
+                Kirim Pesan
+              </button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <footer class="site-footer">
+      <div class="container text-center">
+        <p>JelajahNusa, Travel Agency Andalan mu.</p>
+      </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/swiper@14.0.1/swiper-bundle.min.js"></script>
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-WyOxWvTyr1QaMPfiPJSv76iReVthorl5uWlFtZPyK0IEB0hGzo9y5Bp9mYanr8Bu"
+      crossorigin="anonymous"
+    ></script>
+    <script src="contact.js"></script>
+    <script>
+      var swiper = new Swiper(".mySwiper", {
+        slidesPerView: 1,
+        spaceBetween: 20,
+        loop: true,
+        pagination: {
+          el: ".swiper-pagination",
+          clickable: true,
+        },
+        breakpoints: {
+          768: { slidesPerView: 2 },
+          992: { slidesPerView: 3 },
+        },
+      });
+    </script>
+  </body>
 </html>
