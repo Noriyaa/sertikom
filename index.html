@@ -83,7 +83,7 @@
           <a href="#destinasi" class="btn btn-lg hero-btn"
             >Explore Destinations</a
           >
-          <a href="pesanpaket.html" class="btn btn-lg hero-btn">Pesan Paketc</a>
+          <a href="pesanpaket.html" class="btn btn-lg hero-btn">Pesan Paket</a>
         </div>
       </div>
 
@@ -103,6 +103,8 @@
                 class="colimg"
                 src="Asset/download (1).jpg"
                 alt="Jalan desa dengan pemandangan pegunungan hijau di Indonesia"
+                loading="lazy"
+                decoding="async"
               />
             </div>
           </div>
@@ -155,7 +157,7 @@
         <div class="swiper-wrapper">
           <div class="swiper-slide">
             <article class="dest-card">
-              <img src="Asset/Tanna lot , Bali.jpg" alt="Bali" />
+              <img src="Asset/Tanna lot , Bali.jpg" alt="Bali" loading="lazy" decoding="async" />
               <div class="dest-body">
                 <span class="dest-loc"
                   ><i class="fa-solid fa-location-dot"></i> Bali</span
@@ -165,7 +167,7 @@
                   Tempat wisata populer dengan pemandangan yang indah nan
                   ikonik.
                 </p>
-                <a href="detail/detail2.html" class="dest-link" target="_blank"
+                <a href="detail/detail2.html" class="dest-link" 
                   >Lihat Detail <i class="fa-solid fa-arrow-right"></i
                 ></a>
               </div>
@@ -177,6 +179,8 @@
               <img
                 src="Asset/pexels-angke-widya-2152285812-32157316.jpg"
                 alt="Raja Ampat"
+                loading="lazy"
+                decoding="async"
               />
               <div class="dest-body">
                 <span class="dest-loc"
@@ -185,7 +189,7 @@
                 >
                 <h3 class="dest-title">Raja Ampat</h3>
                 <p class="dest-text">Perkumpulan pulau indah nan menawan.</p>
-                <a href="detail/detail3.html" class="dest-link"
+                <a href="detail/detail3.html" class="dest-link" 
                   >Lihat Detail <i class="fa-solid fa-arrow-right"></i
                 ></a>
               </div>
@@ -195,8 +199,10 @@
           <div class="swiper-slide">
             <article class="dest-card">
               <img
-                src="Asset/pexels-lim-jia-le-1643207804-34390984.jpg"
+                src="Asset/bromo.jpg"
                 alt="Bromo"
+                loading="lazy"
+                decoding="async"
               />
               <div class="dest-body">
                 <span class="dest-loc"
@@ -218,6 +224,8 @@
               <img
                 src="Asset/pexels-terasdondon-31987649.jpg"
                 alt="Labuan Bajo"
+                loading="lazy"
+                decoding="async"
               />
               <div class="dest-body">
                 <span class="dest-loc"
@@ -240,6 +248,8 @@
               <img
                 src="Asset/Pantai Ora Maluku Dengan Suasana Layaknya Maldives - Wisata Milenial.jpg"
                 alt="Pantai Ora"
+                loading="lazy"
+                decoding="async"
               />
               <div class="dest-body">
                 <span class="dest-loc"
@@ -276,6 +286,8 @@
               class="package-img"
               src="Asset/Tanna lot , Bali.jpg"
               alt="Bali Escape"
+              loading="lazy"
+              decoding="async"
             />
             <span class="package-badge"
               ><i class="fa-regular fa-clock"></i> 3 Hari 2 Malam</span
@@ -302,8 +314,10 @@
           <div class="package-img-wrap">
             <img
               class="package-img"
-              src="Asset/pexels-lim-jia-le-1643207804-34390984.jpg"
+              src="Asset/bromo.jpg"
               alt="Bromo Sunrise Trip"
+              loading="lazy"
+              decoding="async"
             />
             <span class="package-badge"
               ><i class="fa-regular fa-clock"></i> 2 Hari 1 Malam</span
@@ -332,6 +346,8 @@
               class="package-img"
               src="Asset/pexels-angke-widya-2152285812-32157316.jpg"
               alt="Raja Ampat Discovery"
+              loading="lazy"
+              decoding="async"
             />
             <span class="package-badge"
               ><i class="fa-regular fa-clock"></i> 4 Hari 3 Malam</span
@@ -361,6 +377,8 @@
               class="package-img"
               src="Asset/pexels-terasdondon-31987649.jpg"
               alt="Labuan Bajo Explorer"
+              loading="lazy"
+              decoding="async"
             />
             <span class="package-badge"
               ><i class="fa-regular fa-clock"></i> 3 Hari 2 Malam</span
@@ -389,9 +407,11 @@
               class="package-img"
               src="Asset/Pantai Ora Maluku Dengan Suasana Layaknya Maldives - Wisata Milenial.jpg"
               alt="Pantai Ora Retreat"
+              loading="lazy"
+              decoding="async"
             />
             <span class="package-badge"
-              ><i class="fa-regular fa-clock"></i> 3 Hari 2 Malam</span
+              ><i class="fa-regular fa-clock"></i> 2 Hari 3 Malam</span
             >
           </div>
           <div class="package-body">
@@ -505,6 +525,10 @@
                 Kirim Pesan
               </button>
             </form>
+
+            <div id="bookToast" class="book-toast d-none" role="status">
+               Mengarahkan ke booking
+            </div>
           </div>
         </div>
       </div>
@@ -522,7 +546,7 @@
       integrity="sha384-WyOxWvTyr1QaMPfiPJSv76iReVthorl5uWlFtZPyK0IEB0hGzo9y5Bp9mYanr8Bu"
       crossorigin="anonymous"
     ></script>
-    <script src="contact.js"></script>
+    <script src="script.js"></script>
     <script>
       var swiper = new Swiper(".mySwiper", {
         slidesPerView: 1,
